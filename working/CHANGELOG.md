@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-01 — Caucus, not party; moved to travisvought.com/egalitarian
+- Renamed to the Egalitarian Caucus: an ideology, not a party, open to anyone in any party or none. No chair, dues or membership list.
+- Pages moved into the travis repository at /egalitarian/ and listed under Civic life on travisvought.com. This repository now holds the working notes.
+
+## 2026-12-01 — The road and the money rule
+- Home: six-step road from Libertarian Enough, linked to each step page; the money rule as Travis's stated position.
+- Platform: new plank "Tax money goes back to people" (step 4); every plank tagged with its step and ordered by the road.
+
 ## 2026-12-01 — All nine books
 - Read every book: Atlantis to Eden I–III, Elon's Inheritance, The Asymmetric Libertarian, Time Over Money, Stop Funding Schools with Houses, Pushed Out, Truth Is Not Enough, Oh, The Liberties You'll See!
 - Home: added the one-line idea, the three vows, equal-justice language, and a table of what each book contributes.

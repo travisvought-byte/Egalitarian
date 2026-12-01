@@ -54,10 +54,29 @@ Freedom is capability, not permission. Systems decide outcomes through incentive
 
 Three rules: stable inputs, rational distribution, built-in efficiency pressure. Replace the school share of property tax with a diversified base (~$12B: sales, income, CAT reform); per-student base plus weights (poverty +25–40%, special ed +50–150%, EL +10–25%, rural +10–20%); money follows the child with a 10–20% hold-back for 2–3 years; regional shared services; admin caps 8–10%; voluntary consolidation.
 
+## The road — Libertarian Enough, six steps (libertarianenough.org/plan/)
+
+1 Stop the harm · 2 Tear up the permission slips · 3 Open the exits · 4 Cap it and set a clock · 5 Push power down · 6 Hand it back. Destination forks: small state or no state; first five steps are the same either way. Rule: build the exit before closing the door; never pull the rug.
+
+Every platform plank is tagged with its step. Programs on the platform are transitional: they exist until step 6 hands them back.
+
+## The money rule — stated by Travis, 2026-12-01
+
+Taxation is theft. Taxes already collected, theft or not, go back to the people who paid them or to people in need, not to businesses and wars.
+
+## Resolved tensions (stated positions)
+
+| Tension | Resolution |
+|---|---|
+| Consent (Book I, children's book) vs tax-funded programs (Schools, Pushed Out) | Money rule: taxation is theft; collected money returns to payers or to people in need; never businesses or wars. Programs are transitional on the road. |
+| Exit hold-back in school funding (10–20% for 2–3 years) vs Covenant of Exit | Temporary bridge under "never pull the rug"; phases out. |
+| A party vs no crown (Book III) and "not through elections" (Book I Ch. 12) | Not a party. A caucus with no chair, dues or membership list. |
+| Libertarian Party vs a new party | Not a rival party; members of the LP or any party can hold it. |
+
 ## Platform method — Time Over Money, Chapter 14
 
 Every proposal must (1) cut friction, (2) cap catastrophic downside, (3) keep accountability. Applied domains: starting a business, building or buying a home, healthcare portability, energy and infrastructure, occupational licensing, tax and regulatory complexity. Chapters 4–6 (incentives, complexity as control, failure cost) supply the diagnosis.
 
-## The party question
+## Caucus, not party — stated by Travis, 2026-12-01
 
-Book I, Ch. 1: the principles "belong to no political party." Ch. 12: Atlantis "does not arrive through elections or ideology." Resolution adopted for the site: a party is a vehicle for applying the principles, not their source.
+"It's more of an ideology than a political party." The Egalitarian Caucus: anyone in any party (or none) who holds the principles. No one runs it. Consistent with Book I Ch. 1 and 12 and Book III (no crown).

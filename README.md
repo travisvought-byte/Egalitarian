@@ -1,6 +1,6 @@
-# American Egalitarian Party
+# The Egalitarian Caucus
 
-Exploratory principles and platform site. Not a registered or ballot-qualified party.
+An ideology, not a party. Open to people in any party, or none. No one runs it.
 
 **Equal in worth. Sovereign in person. Free to cooperate.**
 
@@ -8,26 +8,20 @@ Exploratory principles and platform site. Not a registered or ballot-qualified p
 
 All by Travis Vought: *From Atlantis to Eden* (Books I–III), *Elon's Inheritance*, *The Asymmetric Libertarian*, *Time Over Money*, *Stop Funding Schools with Houses*, *Pushed Out*, *Truth Is Not Enough*, *Oh, The Liberties You'll See!* See `working/PHILOSOPHY.md` for the chapter-level map.
 
-## What's here
+## Where it lives
+
+The pages are live at **https://travisvought.com/egalitarian/** and their source is in the `egalitarian/` folder of the travisvought-byte/travis repository. This repository keeps the working notes:
 
 | Path | Purpose |
 |---|---|
-| `index.html` | Founding statement, one-line idea, four pillars, eight principles, three vows, equality without coercion, why a party, the books |
-| `platform.html` | Draft platform: the test, nine systems, open questions |
-| `working/PHILOSOPHY.md` | Source map: chapter → principle |
-| `working/QUESTIONS.md` | Open policy questions register |
-| `working/RESEARCH.md` | Administrative verification checklist (FEC, Ohio SOS) |
+| `working/PHILOSOPHY.md` | Source map across all nine books, the road, the money rule, resolved tensions |
+| `working/QUESTIONS.md` | Open policy questions and plank status |
+| `working/RESEARCH.md` | Administrative notes (none needed while it stays an ideology) |
 | `working/CHANGELOG.md` | Change log |
-| `assets/` | Stylesheet, icon sprite, favicon |
+| `index.html` | Forwards to the live page |
 
 ## How the work flows
 
-GitHub is the official copy. Drafts can start anywhere (Google Drive folder "American Egalitarian Party", ChatGPT, Claude). They're pulled into this repo and committed here, so there's one version of record.
+The live page in the travis repository is the official copy, and these notes are its record. Drafts can start anywhere (Google Drive folder "American Egalitarian Party" — now the Egalitarian Caucus, ChatGPT, Claude). They're pulled into this repo and committed here, so there's one version of record.
 
 Nothing on the site is an adopted position until it's marked adopted in `working/QUESTIONS.md`.
-
-## Site conventions
-
-- Same type and palette family as travisvought.com (Archivo, Source Serif 4; fonts under the SIL Open Font License, see `fonts/`).
-- Accessibility: skip link, semantic headings, every icon decorative with a visible text label, light and dark mode, reduced-motion respected.
-- GoatCounter visit counting (shared `vhg-guide` account, paths prefixed `/egalitarian`).

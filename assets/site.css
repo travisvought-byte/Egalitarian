@@ -90,3 +90,13 @@ th{font-family:var(--display);font-size:.9rem}
 
 .foot{padding-block:2.5rem 3.5rem;font-size:.95rem;color:var(--slate)}
 .foot p{margin:.3rem 0}
+
+.road{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;counter-reset:none}
+.road li{background:var(--sheet);border:1px solid var(--rule);border-top:4px solid var(--brass);border-radius:.5rem;padding:1.25rem 1.4rem}
+.road .head{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem}
+.road .num{font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1;color:var(--brass-ink);min-width:1.1rem}
+.road h3{margin:0;font-size:1.1rem}
+.road h3 a{text-decoration:none}
+.road h3 a:hover{text-decoration:underline}
+.road p{margin:0;font-size:1rem}
+.step{display:inline-block;font-family:var(--display);font-size:.78rem;font-weight:700;background:var(--mist);color:var(--spruce);border-radius:999px;padding:.15rem .65rem;margin-left:.25rem;vertical-align:middle}
