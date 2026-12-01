@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-01 — A philosophy
+- Renamed "Egalitarian, a philosophy by Travis Vought" (was the Egalitarian Caucus). No members, said plainly in his voice.
+- "Divinity of everyone." Washington owns nothing; nations, peoples and states can own land. Homesteads from state land too.
+- Review fixes: judge-the-act line in Homelands, step 1 order, platform nav and labels, atrocities line.
+
 ## 2026-12-01 — Golden eagle; three planks
 - Icon: golden eagle standing on an open book (the caucus). Travis's own symbol is the blue eagle / Thunderbird (Legalize Freedom mural).
 - Platform: End predatory interest (step 1), Politicians answer like everyone else (step 4), Every public dollar traceable (step 4). Eighteen planks.

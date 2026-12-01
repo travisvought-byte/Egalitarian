@@ -88,15 +88,22 @@ Protecting people comes above anything else. Price gouging and predatory lending
 
 Not tribal: when our own side steps over the line, we handle it. Equality means self-determination plus the expectation of mutual aid regardless of what the person can do for you in return. Side with the person being crushed, never the one doing the crushing.
 
+## Name, ownership and land — stated by Travis, 2026-12-01
+
+- It's a philosophy, not a caucus, party or group: "Egalitarian, a philosophy by Travis Vought." His own; he came up with it. No members, because he doesn't want to manage people.
+- Founding statement now reads "the divinity of everyone."
+- Nations, peoples and states can own land (they're groups of people); the national government owns nothing. Federal land to Native nations; federal buildings to the states and communities they sit in; homesteads from state land and by agreement with Native nations.
+
 ## Resolved tensions (stated positions)
 
 | Tension | Resolution |
 |---|---|
 | Consent (Book I, children's book) vs tax-funded programs (Schools, Pushed Out) | Money rule: taxation is theft; collected money returns to payers or to people in need; never businesses or wars. Programs are transitional on the road. |
 | Exit hold-back in school funding (10–20% for 2–3 years) vs Covenant of Exit | Temporary bridge under "never pull the rug"; phases out. |
-| A party vs no crown (Book III) and "not through elections" (Book I Ch. 12) | Not a party. A caucus with no chair, dues or membership list. |
+| A party vs no crown (Book III) and "not through elections" (Book I Ch. 12) | Not a party or group: Travis's own philosophy, no members. |
 | Interest caps as price controls vs libertarian economics | People before theory: protecting people comes first. |
-| Libertarian Party vs a new party | Not a rival party; members of the LP or any party can hold it. |
+| Libertarian Party vs a new party | Not a party; anyone in the LP or any party can hold the philosophy. |
+| Land back vs government owns nothing | Nations, peoples and states can own land; the national government can't. |
 
 ## Platform method — Time Over Money, Chapter 14
 

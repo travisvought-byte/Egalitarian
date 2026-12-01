@@ -1,6 +1,6 @@
-# The Egalitarian Caucus
+# Egalitarian
 
-An ideology, not a party. Open to people in any party, or none. No one runs it.
+A philosophy by Travis Vought. Not a party or a group, and no members.
 
 **Equal in worth. Sovereign in person. Free to cooperate.**
 
@@ -22,6 +22,6 @@ The pages are live at **https://travisvought.com/egalitarian/** and their source
 
 ## How the work flows
 
-The live page in the travis repository is the official copy, and these notes are its record. Drafts can start anywhere (Google Drive folder "American Egalitarian Party" — now the Egalitarian Caucus, ChatGPT, Claude). They're pulled into this repo and committed here, so there's one version of record.
+The live page in the travis repository is the official copy, and these notes are its record. Drafts can start anywhere (Google Drive folder "American Egalitarian Party", ChatGPT, Claude). They're pulled into this repo and committed here, so there's one version of record.
 
 Nothing on the site is an adopted position until it's marked adopted in `working/QUESTIONS.md`.
