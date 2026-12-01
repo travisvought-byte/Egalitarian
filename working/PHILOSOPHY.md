@@ -64,6 +64,10 @@ Every platform plank is tagged with its step. Programs on the platform are trans
 
 Taxation is theft. Taxes already collected, theft or not, go back to the people who paid them or to people in need, not to businesses and wars.
 
+## What government is for — stated by Travis, 2026-12-01
+
+Government shouldn't own anything — no resources. Hoarding resources is the core problem, including what it pays the people who are supposed to be stewards. Anything government does that isn't redressing the issues of the people is a travesty. Site framing: everything held is held in trust; publish it, return surpluses, hand back what isn't serving the people; stewards' pay tied to what the people they serve earn (median household income is a draft mechanism, not Travis's words).
+
 ## Resolved tensions (stated positions)
 
 | Tension | Resolution |

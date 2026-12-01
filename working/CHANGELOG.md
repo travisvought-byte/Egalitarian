@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 — What government is for
+- Home: "What government is for": government owns nothing, its one job is redressing the people's issues, plus the money rule.
+- Platform: "Government owns nothing" (step 6) and "Stewards paid like the people they serve" (step 4). Twelve planks.
+
 ## 2026-12-01 — Caucus, not party; moved to travisvought.com/egalitarian
 - Renamed to the Egalitarian Caucus: an ideology, not a party, open to anyone in any party or none. No chair, dues or membership list.
 - Pages moved into the travis repository at /egalitarian/ and listed under Civic life on travisvought.com. This repository now holds the working notes.

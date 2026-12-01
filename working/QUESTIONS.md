@@ -18,6 +18,8 @@ No answers are adopted. Use this register to separate philosophical commitments 
 | Tax and regulatory complexity | One-page filing, automatic refunds, repeal review | TOM Ch. 14 | Draft plank on site |
 | Failure reset | Fresh-start paths; one failure isn't permanent exclusion | Asymmetric Libertarian Ch. 5, 8 | Draft plank on site |
 | School funding | Students, not houses: base + weights, money follows child | Stop Funding Schools with Houses | Draft plank on site |
+| Government holdings | Government owns nothing: inventory, return surpluses, hand back | Travis, 2026-12-01 | Draft plank on site |
+| Stewards' pay | Pay tied to what the people served earn (median household income proposed) | Travis, 2026-12-01; mechanism is a draft | Draft plank on site |
 | Family courts | Time, cost, complexity, access | Pushed Out; Truth Is Not Enough | Draft plank on site |
 
 For each proposal record: source principle, alternatives, evidence, costs, legal constraints, strongest counterargument, adoption status.
