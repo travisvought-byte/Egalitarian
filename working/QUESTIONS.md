@@ -22,6 +22,8 @@ No answers are adopted. Use this register to separate philosophical commitments 
 | Stewards' pay | Pay tied to local median household income | Travis, 2026-12-01 | Draft plank on site |
 | Land back | All government-held land to Native nations, now; trust land transferred outright; no one moved off land they own | Travis, 2026-12-01 | Draft plank on site |
 | Homelands | Homesteading reopened for Black communities, communities without a homeland, newcomers; title to people; land by agreement with Native nations | Travis, 2026-12-01 | Draft plank on site; land source open |
+| Intelligence agencies | Warrants for any surveillance of Americans, published top-line budgets, sunsetting authorities, personal accountability for lying | Travis's stance (intelligence agencies anger him most); mechanisms drafted by Claude | Draft plank on site |
+| Foreign aid | No blank checks to foreign governments, any of them | Drafted from Travis's money rule (not to wars) and his anger at the US and Israeli governments | On home page |
 | Family courts | Time, cost, complexity, access | Pushed Out; Truth Is Not Enough | Draft plank on site |
 
 For each proposal record: source principle, alternatives, evidence, costs, legal constraints, strongest counterargument, adoption status.
