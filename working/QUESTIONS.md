@@ -27,6 +27,11 @@ No answers are adopted. Use this register to separate philosophical commitments 
 | Predatory interest | Ohio HB 123 model nationwide: 28% interest cap, total cost capped at 60% of principal, full-cost disclosure, no fee-stacking rollovers | Travis's stance; mechanism from Ohio law | Draft plank on site; price-control critique answered (people before theory) |
 | Politicians | Term limits (rotation), no individual stock trading in office, published lobbyist meetings, 5-year lobbying ban, links Abuse of Office | Travis's stance; mechanisms drafted by Claude | Draft plank on site |
 | Fraud, waste, abuse | Every public dollar in a searchable ledger, annual independent audit, clawbacks, whistleblower share, personal liability | Travis's stance; AML-style mechanisms drafted by Claude | Draft plank on site |
+| Bodily autonomy | End cannabis prohibition, auto-seal records, free people jailed for it; adults' bodies, treatments and consensual work are theirs; force/trafficking stay crimes | Travis; Book I Ch. 1; Libertarian Enough causes | Draft plank on site |
+| Disability | Raise and index the SSI $2,000 asset limit (frozen since 1989), end the marriage penalty, no repeat reviews for permanent conditions, real accessibility | Travis; mechanisms drafted by Claude | Draft plank on site |
+| Makers | Sell homemade food and goods to informed buyers without a license | Travis; Libertarian Enough step 2 | Draft plank on site |
+| Veterans | Claim deadlines, benefit of the doubt, no re-exams for permanent conditions, outside care when VA can't see you, discharge reviews weigh combat stress | Travis; mechanisms drafted by Claude | Draft plank on site |
+| Elders | Visitation can't be shut off building-wide; clear red tape for volunteer visitors and senior gatherings | Travis; mechanisms drafted by Claude | Draft plank on site |
 | Family courts | Time, cost, complexity, access | Pushed Out; Truth Is Not Enough | Draft plank on site |
 
 For each proposal record: source principle, alternatives, evidence, costs, legal constraints, strongest counterargument, adoption status.

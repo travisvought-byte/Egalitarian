@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 — Every group gets a plank
+- Travis: every group his work has shown a path for gets a plank. Added body, disability, makers, veterans, elders (23 fixes); links to Mobility Talk, the veteran guide, Find Bingo, OhioWeed, The Reefer, beekeepers, Yoga Mom Talk, Afromaps, Nina's Map.
+- Home: "Find yourself here" routes each group to its plank and guide.
+
 ## 2026-12-01 — A philosophy
 - Renamed "Egalitarian, a philosophy by Travis Vought" (was the Egalitarian Caucus). No members, said plainly in his voice.
 - "Divinity of everyone." Washington owns nothing; nations, peoples and states can own land. Homesteads from state land too.
