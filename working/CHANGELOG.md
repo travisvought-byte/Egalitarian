@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-01 — Homelands
+- Platform: "Homelands for everyone still waiting" (step 1). Fourteen planks. Federal government owns nothing inside the states (Government owns nothing, steps 5–6).
+
 ## 2026-12-01 — Land back
 - Platform: "Land back" (step 1): all government-held land to Native nations, trust land transferred outright, no one moved off land they own; links Nina's Map. Thirteen planks.
 

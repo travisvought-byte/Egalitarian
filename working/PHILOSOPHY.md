@@ -74,6 +74,12 @@ Land the government took from Native Americans goes back to Native nations — a
 The federal government shouldn't own anything inside the states (Travis, 2026-12-01). Site: added to "Government owns nothing" (steps 5–6).
 Context used on the site: federal government owns ~640M acres, ~28% of US land (CRS R42346, Sept 2026); ~56M acres held in trust by the US for tribes and individuals, not alienable without Interior approval (BIA).
 
+## Homelands — stated by Travis, 2026-12-01
+
+Land set aside for Black communities and any community without a homeland, including people still coming. America homesteaded for white settlers for centuries, then pulled up the ladder.
+Context on site: Homestead Act ~270M acres, ~10% of US (NPS); Field Order 15 set aside ~400,000 acres in 40-acre plots for freed families, reversed by Andrew Johnson in 1865.
+Open tension: Land back says every acre of government land goes to Native nations. Site default: homeland land comes by agreement with Native nations. Awaiting Travis's call.
+
 ## Resolved tensions (stated positions)
 
 | Tension | Resolution |

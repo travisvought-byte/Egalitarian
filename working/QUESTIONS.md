@@ -21,6 +21,7 @@ No answers are adopted. Use this register to separate philosophical commitments 
 | Government holdings | Government owns nothing: inventory, return surpluses, hand back | Travis, 2026-12-01 | Draft plank on site |
 | Stewards' pay | Pay tied to local median household income | Travis, 2026-12-01 | Draft plank on site |
 | Land back | All government-held land to Native nations, now; trust land transferred outright; no one moved off land they own | Travis, 2026-12-01 | Draft plank on site |
+| Homelands | Homesteading reopened for Black communities, communities without a homeland, newcomers; title to people; land by agreement with Native nations | Travis, 2026-12-01 | Draft plank on site; land source open |
 | Family courts | Time, cost, complexity, access | Pushed Out; Truth Is Not Enough | Draft plank on site |
 
 For each proposal record: source principle, alternatives, evidence, costs, legal constraints, strongest counterargument, adoption status.
