@@ -84,7 +84,7 @@ Open tension: Land back says every acre of government land goes to Native nation
 
 Protecting people comes above anything else. Price gouging and predatory lending aren't free game, whatever libertarian economic purists say. Resolves the price-cap tension in the predatory interest plank.
 
-## No tribe; what equality means — stated by Travis, 2026-12-01
+## Principles before team (site wording; Travis said "not tribal"); what equality means — stated by Travis, 2026-12-01
 
 Not tribal: when our own side steps over the line, we handle it. Equality means self-determination plus the expectation of mutual aid regardless of what the person can do for you in return. Side with the person being crushed, never the one doing the crushing.
 
