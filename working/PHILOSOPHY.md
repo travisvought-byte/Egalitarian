@@ -80,6 +80,10 @@ Land set aside for Black communities and any community without a homeland, inclu
 Context on site: Homestead Act ~270M acres, ~10% of US (NPS); Field Order 15 set aside ~400,000 acres in 40-acre plots for freed families, reversed by Andrew Johnson in 1865.
 Open tension: Land back says every acre of government land goes to Native nations. Site default: homeland land comes by agreement with Native nations. Awaiting Travis's call.
 
+## People before theory — stated by Travis, 2026-12-01
+
+Protecting people comes above anything else. Price gouging and predatory lending aren't free game, whatever libertarian economic purists say. Resolves the price-cap tension in the predatory interest plank.
+
 ## Resolved tensions (stated positions)
 
 | Tension | Resolution |
@@ -87,6 +91,7 @@ Open tension: Land back says every acre of government land goes to Native nation
 | Consent (Book I, children's book) vs tax-funded programs (Schools, Pushed Out) | Money rule: taxation is theft; collected money returns to payers or to people in need; never businesses or wars. Programs are transitional on the road. |
 | Exit hold-back in school funding (10–20% for 2–3 years) vs Covenant of Exit | Temporary bridge under "never pull the rug"; phases out. |
 | A party vs no crown (Book III) and "not through elections" (Book I Ch. 12) | Not a party. A caucus with no chair, dues or membership list. |
+| Interest caps as price controls vs libertarian economics | People before theory: protecting people comes first. |
 | Libertarian Party vs a new party | Not a rival party; members of the LP or any party can hold it. |
 
 ## Platform method — Time Over Money, Chapter 14
