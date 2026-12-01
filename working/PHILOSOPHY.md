@@ -4,7 +4,7 @@ Analytical summary of the source texts. All nine of Travis's books were read on 
 
 ## Founding statement
 
-> Every person has an equal stake in the divinity of man. That stake is revealed through the inheritance of understanding: humanity discovering, preserving and passing fundamental truths from one generation to the next.
+> Every person has an equal stake in the divinity of humanity. That stake is revealed through the inheritance of understanding: humanity discovering, preserving and passing fundamental truths from one generation to the next.
 
 This ties to the Faire of Imperfect Knowledge (Book I, Ch. 2): no one holds the whole truth, each person inherits fragments and can add to the whole. Equal worth is not identical capability.
 
@@ -91,7 +91,7 @@ Not tribal: when our own side steps over the line, we handle it. Equality means 
 ## Name, ownership and land — stated by Travis, 2026-12-01
 
 - It's a philosophy, not a caucus, party or group: "Egalitarian, a philosophy by Travis Vought." His own; he came up with it. No members, because he doesn't want to manage people.
-- Founding statement now reads "the divinity of everyone."
+- Founding statement now reads "Every person has an equal stake in the divinity of humanity." (Travis, final wording)
 - Nations, peoples and states can own land (they're groups of people); the national government owns nothing. Federal land to Native nations; federal buildings to the states and communities they sit in; homesteads from state land and by agreement with Native nations.
 
 ## Resolved tensions (stated positions)
