@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 — Golden eagle; three planks
+- Icon: golden eagle standing on an open book (the caucus). Travis's own symbol is the blue eagle / Thunderbird (Legalize Freedom mural).
+- Platform: End predatory interest (step 1), Politicians answer like everyone else (step 4), Every public dollar traceable (step 4). Eighteen planks.
+
 ## 2026-12-01 — Homelands
 - Platform: "Homelands for everyone still waiting" (step 1). Fourteen planks. Federal government owns nothing inside the states (Government owns nothing, steps 5–6).
 
