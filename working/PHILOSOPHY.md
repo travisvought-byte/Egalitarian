@@ -71,6 +71,7 @@ Government shouldn't own anything — no resources. Hoarding resources is the co
 ## Land back — stated by Travis, 2026-12-01
 
 Land the government took from Native Americans goes back to Native nations — all government-controlled land, immediately. Travis considered letting nations move people off, then said that may go too far; the site says no one is moved off land they own. Median household income as the stewards'-pay measure: confirmed by Travis.
+The federal government shouldn't own anything inside the states (Travis, 2026-12-01). Site: added to "Government owns nothing" (steps 5–6).
 Context used on the site: federal government owns ~640M acres, ~28% of US land (CRS R42346, Sept 2026); ~56M acres held in trust by the US for tribes and individuals, not alienable without Interior approval (BIA).
 
 ## Resolved tensions (stated positions)
