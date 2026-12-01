@@ -1,6 +1,6 @@
 # Philosophical source map
 
-Analytical summary of the source texts. The public wording lives on `index.html`.
+Analytical summary of the source texts. All nine of Travis's books were read on 2026-12-01. The public wording lives on `index.html`.
 
 ## Founding statement
 
@@ -29,6 +29,30 @@ This ties to the Faire of Imperfect Knowledge (Book I, Ch. 2): no one holds the 
 | 6 | Stewardship | Ownership entails responsibility, not domination. |
 | 8–9 | Accountability | Transparency, rotation, proportional justice, boundaries; maintenance before collapse. |
 | 9–11 | Decentralization | Decisions close to consequences; small circles of trust scale better than distant hierarchies. |
+
+## One-line bridge — Oh, The Liberties You'll See!
+
+"Liberty for me means liberty for YOU." Liberty held equally is the egalitarian claim; equality without coercion is the libertarian one.
+
+## Three vows — the series and Elon's Inheritance
+
+| Vow | Source | Text basis |
+|---|---|---|
+| No one rules | Book II Ch. II; Book III Ch. IX, XI, XIII | "No Watcher would rule a people... No teacher would withhold exit." Decisions made by those who bear them; weight returned downward. |
+| No one is trapped | Book II Ch. II | "If someone cannot leave, it is not guidance. It is captivity." Restraint is "the choice to remain leaveable." |
+| No one carries it for you | Elon's Inheritance Ch. XIII–XIV; Book III Ch. XI | "There is no structure that will carry moral weight for you." Inheritance = free speech, individual agency, moral responsibility. |
+
+## Equality under the law — Pushed Out / Truth Is Not Enough
+
+"There is no freedom until women and men are equal under the law." Equality means the system is usable: people can enter, stay, be heard and reach an outcome that works. Courts filter by time, cost, complexity and access.
+
+## Method — The Asymmetric Libertarian (2026) and Time Over Money (rewrite)
+
+Freedom is capability, not permission. Systems decide outcomes through incentives, friction, information and failure cost. Test: does a system increase the number of people who can act, adapt and recover?
+
+## Schools — Stop Funding Schools with Houses
+
+Three rules: stable inputs, rational distribution, built-in efficiency pressure. Replace the school share of property tax with a diversified base (~$12B: sales, income, CAT reform); per-student base plus weights (poverty +25–40%, special ed +50–150%, EL +10–25%, rural +10–20%); money follows the child with a 10–20% hold-back for 2–3 years; regional shared services; admin caps 8–10%; voluntary consolidation.
 
 ## Platform method — Time Over Money, Chapter 14
 

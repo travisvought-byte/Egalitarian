@@ -6,15 +6,14 @@ Exploratory principles and platform site. Not a registered or ballot-qualified p
 
 ## Sources
 
-- *From Atlantis to Eden*, Book I (Travis Vought, Oct 2026 library copy): the principles.
-- *Time Over Money: The Asymmetric Libertarian* (Travis Vought), Chapter 14: the platform method and the six policy areas.
+All by Travis Vought: *From Atlantis to Eden* (Books I–III), *Elon's Inheritance*, *The Asymmetric Libertarian*, *Time Over Money*, *Stop Funding Schools with Houses*, *Pushed Out*, *Truth Is Not Enough*, *Oh, The Liberties You'll See!* See `working/PHILOSOPHY.md` for the chapter-level map.
 
 ## What's here
 
 | Path | Purpose |
 |---|---|
-| `index.html` | Founding statement, four pillars, eight principles, equality without coercion, why a party |
-| `platform.html` | Draft platform: the three-part test, six systems, open questions |
+| `index.html` | Founding statement, one-line idea, four pillars, eight principles, three vows, equality without coercion, why a party, the books |
+| `platform.html` | Draft platform: the test, nine systems, open questions |
 | `working/PHILOSOPHY.md` | Source map: chapter → principle |
 | `working/QUESTIONS.md` | Open policy questions register |
 | `working/RESEARCH.md` | Administrative verification checklist (FEC, Ohio SOS) |
