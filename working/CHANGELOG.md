@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-01 — Land back
+- Platform: "Land back" (step 1): all government-held land to Native nations, trust land transferred outright, no one moved off land they own; links Nina's Map. Thirteen planks.
+
 ## 2026-12-01 — What government is for
 - Home: "What government is for": government owns nothing, its one job is redressing the people's issues, plus the money rule.
 - Platform: "Government owns nothing" (step 6) and "Stewards paid like the people they serve" (step 4). Twelve planks.

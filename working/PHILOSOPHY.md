@@ -66,7 +66,12 @@ Taxation is theft. Taxes already collected, theft or not, go back to the people 
 
 ## What government is for — stated by Travis, 2026-12-01
 
-Government shouldn't own anything — no resources. Hoarding resources is the core problem, including what it pays the people who are supposed to be stewards. Anything government does that isn't redressing the issues of the people is a travesty. Site framing: everything held is held in trust; publish it, return surpluses, hand back what isn't serving the people; stewards' pay tied to what the people they serve earn (median household income is a draft mechanism, not Travis's words).
+Government shouldn't own anything — no resources. Hoarding resources is the core problem, including what it pays the people who are supposed to be stewards. Anything government does that isn't redressing the issues of the people is a travesty. Site framing: everything held is held in trust; publish it, return surpluses, hand back what isn't serving the people; stewards' pay tied to what the people they serve earn (median household income — proposed by Claude, confirmed by Travis).
+
+## Land back — stated by Travis, 2026-12-01
+
+Land the government took from Native Americans goes back to Native nations — all government-controlled land, immediately. Travis considered letting nations move people off, then said that may go too far; the site says no one is moved off land they own. Median household income as the stewards'-pay measure: confirmed by Travis.
+Context used on the site: federal government owns ~640M acres, ~28% of US land (CRS R42346, Sept 2026); ~56M acres held in trust by the US for tribes and individuals, not alienable without Interior approval (BIA).
 
 ## Resolved tensions (stated positions)
 
