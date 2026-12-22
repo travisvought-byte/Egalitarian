@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22 — Mutual defense
+- Home: new "Mutual defense" section between the vows and the road. Travis: non-aggression fails; mutual defense against aggression and force is the minimum. Those who can't are covered; those who can and never will shouldn't expect help.
+
 ## 2026-12-01 — Every group gets a plank
 - Travis: every group his work has shown a path for gets a plank. Added body, disability, makers, veterans, elders (23 fixes); links to Mobility Talk, the veteran guide, Find Bingo, OhioWeed, The Reefer, beekeepers, Yoga Mom Talk, Afromaps, Nina's Map.
 - Home: "Find yourself here" routes each group to its plank and guide.
