@@ -1,12 +1,12 @@
 # Egalitarian
 
-A philosophy by Travis Vought. Not a party or a group, and no members.
+A philosophy for people in any party or none. Not a party or a group, and no members.
 
 **Equal in worth. Sovereign in person. Free to cooperate.**
 
 ## Sources
 
-All by Travis Vought: *From Atlantis to Eden* (Books I–III), *Elon's Inheritance*, *The Asymmetric Libertarian*, *Time Over Money*, *Stop Funding Schools with Houses*, *Pushed Out*, *Truth Is Not Enough*, *Oh, The Liberties You'll See!* See `working/PHILOSOPHY.md` for the chapter-level map.
+Books by Travis Vought: *From Atlantis to Eden* (Books I–III), *Elon's Inheritance*, *The Asymmetric Libertarian*, *Time Over Money*, *Stop Funding Schools with Houses*, *Pushed Out*, *Truth Is Not Enough*, *Oh, The Liberties You'll See!* See `working/PHILOSOPHY.md` for the chapter-level map.
 
 ## Where it lives
 
@@ -18,7 +18,7 @@ The pages are live at **https://travisvought.com/egalitarian/** and their source
 | `working/QUESTIONS.md` | Open policy questions and plank status |
 | `working/RESEARCH.md` | Administrative notes (none needed while it stays an ideology) |
 | `working/CHANGELOG.md` | Change log |
-| `index.html` | Forwards to the live page |
+| `index.html`, `platform.html`, `assets/` | Copies of the live pages |
 
 ## How the work flows
 

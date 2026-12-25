@@ -1,9 +1,10 @@
 # Egalitarian: notes for Claude
 
-A philosophy by Travis Vought, built from his books. Not a party, no members. Lives at travisvought.com/egalitarian (copied into the travis repo).
+A philosophy for people in any party or none. Not a party, no members. Lives at travisvought.com/egalitarian (copied into the travis repo).
 
 - Build: `none (plain HTML)`
 - Check before pushing: open the page and check links
+- Voice (Travis, Dec 25, 2026): connect people and concepts. Paraphrase so each idea follows logically; no signed quotes, "by Travis Vought" lines or "I came up with it". Credit him once, in Further reading. Details in `working/PHILOSOPHY.md`, "Voice and credit".
 - Working notes are in `working/PHILOSOPHY.md`. Every plank is tagged with its step on the six-step road.
 
 ## Owner standards (same in all of Travis's repos)

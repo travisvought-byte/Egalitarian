@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-25 — Ideas first, credit light
+- Travis: soften the "things I came up with" wording, credit him less, paraphrase instead of quoting; the point is connecting people and concepts.
+- Home: removed "by Travis Vought" from the eyebrow, footer, description and link preview; signed quotes and book quotes are now plain statements in the page's own voice. Each principle names who it touches and links its plank (chapter tags moved out; the map is in PHILOSOPHY.md). "The books behind it" is now "Further reading".
+- Platform: the principle tags link to the principles; the open-questions table lists who each question touches instead of book chapters; description says twenty-three fixes.
+- travisvought.com home page: Egalitarian card and "rights of all peoples" line match.
+- No positions added, dropped or softened.
+
 ## 2026-12-22 — Mutual defense
 - Home: new "Mutual defense" section between the vows and the road. Travis: non-aggression fails; mutual defense against aggression and force is the minimum. Those who can't are covered; those who can and never will shouldn't expect help.
 
